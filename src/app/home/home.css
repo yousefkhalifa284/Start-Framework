@@ -1,0 +1,35 @@
+.home{
+  background-color: #1ABC9C;
+
+}
+
+.img {
+  height: 250px;
+  width: 250px;
+}
+.img img {
+  width: 80%;
+}
+
+h1{
+  color: white;
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Inter", sans-serif;
+
+}
+
+.home-star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.home-star span {
+  flex-grow: 1;
+  height: 4px;
+  width: 77px;
+  background-color: white;
+}
+

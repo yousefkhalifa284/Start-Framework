@@ -1,0 +1,21 @@
+.title{
+  color : white;
+  font-family: "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+nav{
+  background-color: #2C3E50;
+}
+
+.nav-link{
+  color : white;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.nav-color{
+  background-color: #1ABC9C;
+}

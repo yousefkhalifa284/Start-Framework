@@ -1,0 +1,52 @@
+
+
+.portfolio h1{
+  font-size: 40px;
+  font-family: 900;
+  color:RGB(44, 62, 80);
+}
+
+.portfolio p{
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+}
+
+.portfolio-star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.portfolio-star span {
+  height: 4px;
+  width: 77px;
+  background-color: RGB(44, 62, 80);
+}
+
+.btn-main {
+  background-color: #1abc9c;
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-main:hover {
+  background-color: #16a085;
+  color: white;
+}
+
+
+.form-control:focus {
+  background-color: transparent;
+  outline: none;
+}
+
+.form-floating > label {
+  padding-left: 0;
+}
+
+.form-control {
+  padding-left: 0;
+}
